@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "TestingExtensions",
     platforms: [
-        .iOS(.v13),
+        .iOS("17.0"),
         .tvOS(.v13),
         .macOS(.v10_15),
         .watchOS(.v6),
